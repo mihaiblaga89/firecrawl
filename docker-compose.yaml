@@ -107,7 +107,7 @@ services:
       # block startup when NUQ_BACKEND=fdb.
       nuq-postgres:
         condition: service_healthy
-        required: false
+        required: true
     ports:
       - "${PORT:-3002}:${INTERNAL_PORT:-3002}"
     volumes:
